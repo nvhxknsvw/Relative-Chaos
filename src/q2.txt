@@ -1,0 +1,60 @@
+# Food fight
+Name a food that is impossible to eat attractively.|Spaghetti/noodles/pasta/ramen|Ribs/bbq ribs|Tacos/taco|Wings/chicken wings|Corn on the cob/corn|Crab legs/crab/lobster|Burger/hamburger/sandwich|Mango/watermelon/fruit
+Name something in the back of the fridge nobody will claim.|Mystery leftovers/leftovers/tupperware|Old takeout/chinese food/takeout|Expired milk/milk|Condiments/old ketchup/sauce/mustard|Moldy cheese/cheese|Rotten vegetables/vegetables/salad/lettuce|Pickles/pickle jar|Baking soda
+Name a food people pretend to like to seem fancy.|Caviar|Oysters/oyster|Sushi|Kale/salad|Wine|Escargot/snails|Blue cheese/stinky cheese/cheese|Black coffee/coffee/espresso
+Name something people put ketchup on that starts an argument.|Eggs|Steak|Hot dog/hot dogs|Mac and cheese/macaroni/pasta|Pizza|Rice|Tacos|Popcorn/ice cream
+Name something you'd eat after dropping it on the floor.|Chips/chip|Cookie|Candy/chocolate|Pizza|French fry/fries|Bread/toast|Popcorn|Grape/fruit/apple
+Name a pizza topping that could end a friendship.|Pineapple|Anchovies|Olives|Mushrooms|Onions|Corn|Broccoli/spinach|Jalapeños/jalapeno/peppers
+Name something people do while waiting for food at a restaurant.|Look at their phone/phone|Eat bread/bread/chips|Talk|Stare at the kitchen/watch the waiter/stare at waiter|Complain|Go to the bathroom/bathroom|Drink water/drink|Draw on the kids menu/color/crayons
+Name something that sounds like it's eating healthy but isn't.|Smoothie|Granola/granola bar|Salad with ranch/salad|Veggie chips|Banana bread/muffin/bran muffin|Frozen yogurt/yogurt|Juice|Carrot cake
+Name a midnight snack.|Cereal|Ice cream|Chips|Leftover pizza/pizza/leftovers|Cheese/shredded cheese|Cookies/cookie|Sandwich/pb and j|Pickles
+Name something you'd never want to hear from a waiter.|Oops/uh oh|Hot plate/careful it's hot|We're out of that/we're out|The kitchen is closed/we're closed|Your card declined/card declined|I dropped it/dropped|Is that your hair/hair/found a hair|Are you sure you want that/are you sure
+Name something people steal from restaurants.|Sugar packets/sugar/ketchup/salt|Napkins|Mints|Silverware/fork/spoon|Glasses/cups|Pens/pen|Menu|Bread/rolls
+Name a kitchen tool most people own but never use.|Bread maker|Waffle maker/waffle iron|Garlic press|Juicer|Blender|Fondue pot/fondue|Food processor/mixer|Melon baller/pasta maker
+Name something people burn even when they're watching it.|Toast/bread|Popcorn|Garlic|Grilled cheese|Bacon|Cookies|Rice|Marshmallow/marshmallows
+Name something you do when the food is too spicy.|Drink milk/milk|Drink water/water/drink|Cry|Sweat|Stick out your tongue/fan your mouth/pant|Eat bread/bread/rice|Pretend you're fine/pretend/lie|Scream/yell
+Name a sandwich ingredient you would NOT share with a date.|Onions/onion|Tuna/fish|Garlic|Egg/egg salad|Sardines/anchovies|Liverwurst/bologna|Pickles|Sauerkraut
+Name something a kid would order if they were allowed anything for dinner.|Ice cream|Pizza|Candy|Chicken nuggets/nuggets|Cake|Mac and cheese|French fries/fries|Cereal
+Name a vegetable that kids feed to the dog.|Broccoli|Peas|Brussels sprouts|Carrots|Green beans/beans|Spinach|Cauliflower|Asparagus
+Name something that's better the next day.|Pizza|Chili|Lasagna|Stew/soup|Curry|Chinese food/fried rice/noodles|Thanksgiving leftovers/turkey/stuffing|Apologies/your mood/sleep
+Name something you'd smell in an office microwave that gets you fired.|Fish/salmon/tuna|Burnt popcorn/popcorn|Eggs|Broccoli|Curry|Garlic|Cabbage/brussels sprouts|A sock/shoes/feet
+Name something people lick that they probably shouldn't.|Fingers/finger|Plate/bowl|Spoon/batter/beaters/mixing spoon|Knife|Yogurt lid/lid|A frozen pole/pole|Envelope/stamp|Someone's face/another person/nose
+Name a food you need a nap after eating.|Turkey|Pasta/spaghetti|Burrito|Pizza|Pancakes/waffles|Burger|Steak|Buffet/everything
+Name something people always overbuy at the warehouse store.|Toilet paper/paper towels|Snacks/chips|Muffins|Fruit/bananas/berries|Chicken/rotisserie chicken|Cheese|Mayonnaise/condiments/ketchup|A kayak/tv/something random
+Name something you'd find under a restaurant table.|Gum|Crumbs/food|Napkin|French fry/fries|Crayons/crayon|A child/kid|Money/coins|Somebody's shoes/shoe/feet
+Name something you'd put on a hot dog.|Mustard|Ketchup|Relish|Onions|Chili|Cheese|Sauerkraut|Jalapeños/jalapenos/peppers
+Name a breakfast food you would eat at 9 p.m.|Cereal|Pancakes|Eggs/omelet|Bacon|Waffles|Toast|French toast|Breakfast burrito/burrito
+Name something people say while eating the last cookie.|Does anyone want this/anyone want this|I deserve this/deserve|Don't judge me/don't tell anyone|I'm starting my diet tomorrow/diet/tomorrow|It was already broken/broken|Mmm/yum/so good|Somebody had to/finders keepers|Oops/sorry
+Name something that has no business being that expensive.|Avocado/guacamole/avocado toast|Movie popcorn/popcorn|Airport water/water/airport food|Coffee/latte|Eggs|Steak|Cereal|Berries/fruit
+Name something a picky eater inspects on their plate.|Onions/onion|Green stuff/vegetables/anything green|Foods touching/food touching|Crust|Sauce|Mushrooms|Seeds|Fat/gristle/skin
+Name an ice cream flavor for people who've given up.|Vanilla/plain vanilla|Rum raisin/raisin|Mint chocolate chip/mint|Chocolate|Rocky road|Neapolitan|Coffee|Pistachio
+Name something you'd do for the last slice of pizza.|Fight/fight someone|Lie|Beg|Share it/split it/cut it in half|Rock paper scissors|Lick it/spit on it|Pay money/pay|Distract everyone/steal it/grab it
+# Finish the search
+Finish the search: "Why does my dog stare at..."|Me/at me|The wall/walls|My food/food/me when i eat|The door/door|The ceiling/ceiling/nothing|The tv/tv|The cat/cat|My baby/ghosts/ghost
+Finish the search: "Is it normal to talk to..."|Yourself/myself|My plants/plants|My pet/dog/cat/pets|God|The TV/tv|My car/car|Ghosts/dead people/ghost|My food/food
+Finish the search: "Can I bring a ___ on a plane?"|Dog/cat/pet|Snack/sandwich/food|Razor|Turkey/ham/meat|Water bottle/water/drink|Pillow|Sword/knife|Lizard/snake/turtle/chicken
+Finish the search: "How to politely tell someone..."|They smell/they stink/body odor|To leave/go home/get out|To be quiet/shut up/stop talking|No|They're wrong/wrong|They have food in their teeth/food in teeth|I don't like them/not interested|To pay me back/they owe you money/pay
+Finish the search: "Why is my baby..."|Crying|Not sleeping/awake|Laughing/laughing in sleep|Staring at me/staring|So big/big/fat|Grunting|Bald|Always hungry/hungry
+Finish the search: "How do I get rid of..."|Ants|Hiccups|A pimple/acne/pimples|Mice/rats/mouse|My ex/ex|Fruit flies/flies|House guests/guests|Wrinkles/stains
+Finish the search: "What happens if you eat too many..."|Carrots|Bananas|Eggs|Gummy bears/gummy vitamins/vitamins|Hot chips/chips/hot cheetos|Prunes/beans|Blueberries/berries/grapes|Tums/cough drops
+Finish the search: "Why do cats hate..."|Water/baths|Cucumbers/cucumber|Closed doors/doors|Dogs/dog|Belly rubs/bellies/being touched|Me|Vacuums/vacuum|Mondays/orange peels/citrus/oranges
+Finish the search: "Can you die from..."|Lack of sleep/no sleep|A broken heart/heartbreak|Boredom/being bored|Hiccups|Eating too much/overeating|Laughing/laughing too much|Embarrassment/being embarrassed|Holding your pee/holding it/holding a sneeze
+Finish the search: "How to pretend to be..."|Sick|Asleep/sleeping|Rich|Busy|Smart/intelligent|Dead|Happy/fine|A mermaid/a vampire
+Finish the search: "Why does my husband..."|Snore|Ignore me/not listen|Sleep so much/sleep|Fart so much/fart|Breathe so loud/breathe/chew so loud|Spend so long in the bathroom/bathroom|Leave socks everywhere/socks/leave a mess|Love me/lie
+Finish the search: "How long can you leave ___ out?"|Pizza|Chicken|Milk|Butter|Eggs|Rice|Pie/cake|A Christmas tree/christmas tree
+Finish the search: "Is it illegal to..."|Drive barefoot/drive without shoes|Own a raccoon/own a monkey/own a tiger/own a sloth|Collect rainwater/rainwater|Sleep in your car/sleep in car|Dig a hole/bury a pet|Marry your cousin/marry a tree|Jaywalk|Eat a swan/burn money
+Finish the search: "What to do when you're..."|Bored|Sad/lonely|Sick|Locked out/lost|Home alone|Hungry|Broke/poor|Snowed in/stuck/grounded
+Finish the search: "My teenager won't..."|Get out of bed/wake up/get up|Talk to me/talk|Do homework/study|Clean their room/clean|Shower|Eat|Get off the phone/phone/put down phone|Get a job/drive
+Finish the search: "Can dogs eat..."|Chocolate|Grapes|Cheese|Peanut butter|Bananas|Pizza|Popcorn|Homework/my homework
+Finish the search: "Why are my feet..."|Cold/so cold|Smelly/stinky|Itchy|Swollen|Big/so big|Purple/blue|Sweaty|Flat/numb
+Finish the search: "How to win..."|The lottery/lottery|An argument/arguments|Her back/your ex back/him back|Rock paper scissors|At chess/chess|A claw machine/claw machine|Friends|Bingo/poker
+Finish the search: "Do fish..."|Sleep|Drink water/get thirsty/drink|Fart|Have feelings/feel pain/feelings|Have tongues/have ears/ears|Pee|Know they're wet/know they are fish|Get bored/bored
+Finish the search: "I accidentally ate..."|Mold/moldy bread|A sticker/fruit sticker/paper|Dog food/cat food|Gum/swallowed gum|A bug/spider/ant|Expired food/expired yogurt/raw chicken|Soap/toothpaste|My roommate's food/too much
+Finish the search: "Why is my car..."|Shaking|Making a noise/noise/squeaking|Not starting/won't start|Beeping|Smoking/overheating|Leaking|So dirty/dirty|Being towed/towed
+Finish the search: "How to survive a..."|Bear attack/bear|Zombie apocalypse/zombies/zombie|Breakup|Shark attack/shark|Family dinner/family reunion/holidays|Long flight/flight|Tornado/earthquake/hurricane|Monday/meeting
+Finish the search: "Is my cat..."|Trying to kill me/plotting to kill me/evil|Fat/overweight|Pregnant|Mad at me/angry|Sick/dying|Happy|Smarter than me/smart|A dog/a ghost
+Finish the search: "Best excuse for..."|Missing work/calling in sick/work|Being late/late|Not doing homework/homework|Not texting back/texting back|Leaving a party early/leaving early/party|Canceling plans/plans|Forgetting a birthday/birthday/anniversary|Speeding/speeding ticket
+Finish the search: "What is the smell in my..."|Fridge|Car|Bathroom/drain/toilet|Basement|Shoes/shoe|House/room|Washing machine/dishwasher|Belly button/armpit/hair
+Finish the search: "How to tell if a watermelon is..."|Ripe/ready|Bad/rotten/spoiled|Seedless|Sweet|Too old/old|A boy or girl/male or female|Cheating on you/lying/judging you
+Finish the search: "My parrot keeps saying..."|Hello/hi|Swear words/bad words/cursing|My name|Shut up|I love you|My secrets/secrets|Feed me/food|Goodbye/bye
+Finish the search: "Why do I always wake up at..."|3 a.m./3am/3/three|4 a.m./4am/4/four|Night/middle of the night|2 a.m./2am/2/two|Noon|The same time/same time|5 a.m./5am/5/five|The good part/good part of a dream
