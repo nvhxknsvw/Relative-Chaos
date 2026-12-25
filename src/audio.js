@@ -1,6 +1,6 @@
 // ---------- Sound: all synthesised, original tune ----------
 const A={on:true,music:true,voice:true,ctx:null,
- init(){if(!this.ctx){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;this.ctx=new C;this.out=this.ctx.createDynamicsCompressor();this.out.connect(this.ctx.destination);this.mg=this.ctx.createGain();this.mg.gain.value=.5;this.mg.connect(this.out);const n=this.ctx.sampleRate*2;this.nb=this.ctx.createBuffer(1,n,this.ctx.sampleRate);const d=this.nb.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1}if(this.ctx.state==='suspended')this.ctx.resume()},
+ init(){if(!this.ctx){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;this.ctx=new C;this.out=this.ctx.createDynamicsCompressor();this.out.connect(this.ctx.destination);this.mg=this.ctx.createGain();this.mg.gain.value=.5;this.mg.connect(this.out);this.vg=this.ctx.createGain();this.vg.gain.value=1.25;this.vg.connect(this.out);const n=this.ctx.sampleRate*2;this.nb=this.ctx.createBuffer(1,n,this.ctx.sampleRate);const d=this.nb.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1}if(this.ctx.state==='suspended')this.ctx.resume()},
  tone(f,t,d,{type='triangle',v=.2,to,out}={}){const c=this.ctx,o=c.createOscillator(),g=c.createGain(),s=c.currentTime+t;o.type=type;o.frequency.setValueAtTime(f,s);if(to)o.frequency.exponentialRampToValueAtTime(to,s+d);g.gain.setValueAtTime(.0001,s);g.gain.linearRampToValueAtTime(v,s+.008);g.gain.exponentialRampToValueAtTime(.0001,s+d);o.connect(g);g.connect(out||this.out);o.start(s);o.stop(s+d+.03)},
  noise(t,d,{v=.2,f=2000,q=.8,type='bandpass',to,out}={}){const c=this.ctx,n=c.createBufferSource(),g=c.createGain(),b=c.createBiquadFilter(),s=c.currentTime+t;n.buffer=this.nb;b.type=type;b.frequency.setValueAtTime(f,s);if(to)b.frequency.exponentialRampToValueAtTime(to,s+d);b.Q.value=q;g.gain.setValueAtTime(v,s);g.gain.exponentialRampToValueAtTime(.0001,s+d);n.connect(b);b.connect(g);g.connect(out||this.out);n.start(s,Math.random());n.stop(s+d+.02)},
  fx(k,a){if(!this.on||!this.ctx)return;const T=(...x)=>this.tone(...x),N=(...x)=>this.noise(...x);({
@@ -18,6 +18,10 @@ const A={on:true,music:true,voice:true,ctx:null,
   coin(){T(980,0,.07,{type:'square',v:.06});T(1470,.05,.12,{type:'square',v:.06})},
   fan(){[[523,0],[523,.13],[523,.26],[698,.4],[880,.62],[1046,.84]].forEach(([f,t])=>{T(f,t,.34,{type:'sawtooth',v:.11});T(f*.75,t,.34,{type:'sawtooth',v:.07});T(f/2,t,.3,{v:.16})});N(.84,1.2,{type:'highpass',f:5000,v:.12})},
   wah(){[311,294,277,262].forEach((f,i)=>T(f,i*.32,i==3?1:.3,{type:'sawtooth',v:.13,to:f*(i==3?.92:.98)}))},
+  rim(){T(190,0,.12,{type:'sine',v:.5,to:90});N(0,.08,{f:1800,v:.25});T(190,.16,.12,{type:'sine',v:.5,to:90});N(.16,.08,{f:1800,v:.25});N(.42,.9,{type:'highpass',f:5200,v:.22})},
+  crickets(){for(let r=0;r<3;r++)for(let i=0;i<5;i++)T(4300+i*20,r*.62+i*.055,.035,{type:'sine',v:.05})},
+  gravy(){for(let i=0;i<9;i++)T(180+i*45,i*.09,.13,{type:'sine',v:.22,to:260+i*70})},
+  gold(){[1047,1319,1568,2093,2637].forEach((f,i)=>T(f,i*.08,.5,{type:'sine',v:.2}))},
   horn(){[0,.16,.32].forEach((t,i)=>{T(415,t,i==2?.6:.12,{type:'sawtooth',v:.14});T(523,t,i==2?.6:.12,{type:'sawtooth',v:.12})})}
  }[k]||(()=>{}))()},
  // step sequencer, 16ths. Two bars of bass, clav and a call-and-answer lead in D dorian.
@@ -31,7 +35,11 @@ const A={on:true,music:true,voice:true,ctx:null,
    next+=st;i++}};go();this.mt=setInterval(go,60)},
  stop(){clearInterval(this.mt);this.kind=null},
  pick(){const v=(window.speechSynthesis?speechSynthesis.getVoices():[]).filter(v=>/^en/i.test(v.lang));if(!v.length)return[];const f=r=>v.find(x=>r.test(x.name));return[f(/Google UK English Male|Daniel|Guy|Ryan|David/)||v[0],f(/Google UK English Female|Google US English|Samantha|Aria|Zira/)||v[v.length-1]]},
- talk(text,who,end){if(!this.voice||!window.speechSynthesis)return false;const vs=this.pick();if(!vs.length)return false;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.voice=vs[who=='toaster'?1:0];u.pitch=who=='toaster'?1.75:.85;u.rate=who=='toaster'?1.15:1.08;u.onend=u.onerror=end;this.u=u;speechSynthesis.speak(u);return true}catch(e){return false}},
- hush(){try{speechSynthesis.cancel()}catch(e){}}
+ duck(on){if(this.mg)this.mg.gain.setTargetAtTime(on?.16:.5,this.ctx.currentTime,.12)},
+ crowd(k,v=.55){if(!this.on||!this.ctx)return;V.clip('c_'+k).then(b=>{if(!b)return;const s=this.ctx.createBufferSource(),g=this.ctx.createGain();g.gain.value=v;s.buffer=b;s.connect(g);g.connect(this.out);s.start()})},
+ sys(text,who,end){if(!window.speechSynthesis)return false;const vs=this.pick();if(!vs.length)return false;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.voice=vs[who=='toaster'?1:0];u.pitch=who=='toaster'?1.75:.85;u.rate=1.1;u.onend=u.onerror=end;this.u=u;speechSynthesis.speak(u);return true}catch(e){return false}},
+ // returns false when nothing will be spoken, so the caption timing is used instead
+ talk(text,who,end){if(!this.voice||!this.ctx)return false;const id=this.tid=(this.tid||0)+1;V.stop();V.plan(text,who).then(b=>{if(this.tid!==id)return;if(b.every(x=>x))V.play(b,who,end);else if(!this.sys(plain(text),who,end))setTimeout(end,900+text.length*45)});return true},
+ hush(){this.tid=(this.tid||0)+1;V.stop();try{speechSynthesis.cancel()}catch(e){}}
 };
 if(window.speechSynthesis)speechSynthesis.getVoices();

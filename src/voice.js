@@ -1,0 +1,20 @@
+// ---------- Voices: recorded clips first, live voice for names and answers, system voice as a last resort ----------
+const AUD=new Set('/*CLIPS*/'.split(' '));
+const V={bufs:new Map,live:new Map,state:'off',src:[],n:0,rate:{host:.97,toaster:1.13},
+ clip(key){if(!this.bufs.has(key))this.bufs.set(key,/^http/.test(location.protocol)?fetch('audio/'+key+'.mp3').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>A.ctx.decodeAudioData(b)).catch(()=>{this.bufs.delete(key);return null}):Promise.resolve(null));return this.bufs.get(key)},
+ // live voice: the same open model that recorded the clips, running in a worker on the TV computer
+ start(){if(this.w||!/^http/.test(location.protocol))return;this.state='loading';const js=`import {KokoroTTS} from 'https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/dist/kokoro.web.js';let t;const q=[];let busy=0;const go=async()=>{if(busy||!t)return;busy=1;while(q.length){const m=q.shift();try{const a=await t.generate(m.text,{voice:m.voice,speed:m.speed});postMessage({id:m.id,a:a.audio,sr:a.sampling_rate})}catch(e){postMessage({id:m.id})}}busy=0};onmessage=e=>{e.data.hot?q.unshift(e.data):q.push(e.data);go()};KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX',{dtype:'q8',device:'wasm',progress_callback:p=>{if(p.status==='progress'&&/onnx/.test(p.file))postMessage({pct:Math.round(p.progress)})}}).then(x=>{t=x;postMessage({ready:1});go()}).catch(e=>postMessage({fail:String(e)}))`;
+  try{this.w=new Worker(URL.createObjectURL(new Blob([js],{type:'text/javascript'})),{type:'module'})}catch(e){this.state='off';return}
+  this.cb={};const no=()=>{this.state='failed';Object.values(this.cb).forEach(f=>f(null));this.cb={};this.note()};this.w.onerror=no;
+  this.w.onmessage=({data:d})=>{if(d.pct!==undefined){this.pct=d.pct;this.note()}else if(d.ready){this.state='ready';this.note()}else if(d.fail){console.warn('live voice',d.fail);no()}else if(this.cb[d.id]){const f=this.cb[d.id];delete this.cb[d.id];if(!d.a)return f(null);let i=0,j=d.a.length-1,m=.05;for(const x of d.a)if(Math.abs(x)>m)m=Math.abs(x);while(i<j&&Math.abs(d.a[i])<.01)i++;while(j>i&&Math.abs(d.a[j])<.01)j--;const s=d.a.slice(Math.max(0,i-300),j+700).map(x=>x/m*.92),b=A.ctx.createBuffer(1,s.length,d.sr);b.copyToChannel(s,0);f(b)}}},
+ note(){const e=document.querySelector('#vnote');if(e)e.textContent=this.text()},
+ text(){return{off:'',loading:`Host is learning to say any name (${this.pct||0}%)`,ready:'Host can say any name and any answer',failed:'Host will say common names only'}[this.state]},
+ make(who,t,hot){t=speakable(t).slice(0,90);const k=who+t.toLowerCase();if(this.live.has(k))return this.live.get(k).p;if(!this.w||this.state==='failed')return Promise.resolve(null);const o={};o.p=new Promise(r=>{const id=++this.n;this.cb[id]=b=>{o.b=b;r(b)};this.w.postMessage({id,text:t,hot,voice:who==='toaster'?'af_bella':'am_fenrir',speed:who==='toaster'?.95:1})});this.live.set(k,o);return o.p},
+ has(who,t){const o=this.live.get(who+speakable(t).slice(0,90).toLowerCase());return!!(o&&o.b)},
+ name(who,n,hot){const k=clipKey(who,n+'!');return AUD.has(k)?this.clip(k):this.make(who,n,hot)},
+ warm(n){if(A.ctx){this.name('host',n);this.name('toaster',n)}},
+ pre(t,who='host'){if(A.ctx&&A.voice)pieces(t).forEach(p=>{if(p.s){const k=clipKey(who,p.s);if(AUD.has(k))this.clip(k)}})},
+ async plan(text,who){const late=new Promise(r=>setTimeout(r,2200,null));return Promise.all(pieces(text).map(p=>{if(p.n)return Promise.race([this.name(who,p.n,1),late]).then(b=>b||'skip');const k=clipKey(who,p.s);return Promise.race([AUD.has(k)?this.clip(k):this.make(who,p.s,1),new Promise(r=>setTimeout(r,4000,null))])}))},
+ play(bufs,who,end){this.stop();const c=A.ctx;let t=c.currentTime+.03;const r=this.rate[who]||1;bufs=bufs.filter(b=>b&&b!=='skip');if(!bufs.length)return end();bufs.forEach((b,i)=>{const s=c.createBufferSource();s.buffer=b;s.playbackRate.value=r;s.connect(A.vg);s.start(t);t+=b.duration/r+.02;this.src.push(s);if(i===bufs.length-1)s.onended=()=>{A.duck(false);end()}});A.duck(true)},
+ stop(){this.src.forEach(s=>{s.onended=null;try{s.stop()}catch(e){}});this.src=[];if(A.ctx)A.duck(false)}
+};
